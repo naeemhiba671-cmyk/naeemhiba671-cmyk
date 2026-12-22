@@ -126,18 +126,6 @@ Graduated: June 2026
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=naeemhiba671-cmyk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naeemhiba671-cmyk&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, learning from new experiences, and exploring opportunities in technology.
